@@ -14,6 +14,22 @@ Student Task Manage is a beginner-friendly backend web application using:
   ## Features
 
   - Student Management
-  - Attendance
+  - Attendance Management
+  - Task Management
+  - Performance Report
+  - Attendance Report
+  - Login Authentication
+  - Dashboard Analytics
 
-  ## Technogies Used
+  ## Technologies Used
+
+  - Python
+  - Flask
+  - TiDB Cloud
+  - HTML
+  - CSS
+  - JavaScript
+  - Bootstrap
+  - Jinja2
+  - Git
+  - GitHub
