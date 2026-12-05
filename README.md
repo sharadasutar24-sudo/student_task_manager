@@ -25,11 +25,24 @@ Student Task Manage is a beginner-friendly backend web application using:
 
   - Python
   - Flask
-  - TiDB Cloud
+  - MySQL
   - HTML
-  - CSS
-  - JavaScript
   - Bootstrap
-  - Jinja2
-  - Git
-  - GitHub
+  - jQuery
+  - Data Tables
+  - Modules
+  - Student CRUD
+  - Attendancation
+  - Tasks
+  - Student Task Assignment
+  - Reports
+  - Authentication
+  - Learning Concepts
+  - CRUD Operations
+  - SQL Queries
+  - INNER JOIN
+  - LEFT JOIN
+  - GROUP BY
+  - Aggregate Functions
+  - Flask Routing
+  - Session Management 
